@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Page</title>
+    <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+/>
+
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        background-color: white;
+        overflow: hidden;
+      }
+
+      .left {
+        float: left;
+        width: 50%;
+        height: 100vh;
+        background-color: rgb(55, 55, 173);
+      }
+
+     .leftImg {
+        width: 40%;
+        height: 55%;
+        position: absolute;      
+        top: 45%;         
+        transform: translateY(-50%); 
+      }
+      .left p{
+        color: white;
+        position: absolute;
+        top: 70%;
+        left:5%;
+        font-size: 30px;
+      }
+
+      .right {
+        float: right;
+        width: 50%;
+        height: 100vh;
+        background-color: white;
+        position: relative;
+      }
+
+      .login-title {
+        position: absolute;
+        top: 10%;
+        left: 45%;
+        transform: translateX(-50%);
+        color: blue;
+        font-size: 28px;
+        font-weight: bold;
+        text-align: center;
+      }
+
+      .form-controller {
+        width: 70%;
+        margin: 0 auto;
+        position: absolute;
+        top: 25%;
+        left: 5%;
+      }
+
+      .form-controller input {
+        width: 100%;
+        padding: 20px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        font-size: 15px;
+        box-sizing: border-box;
+      }
+
+      .form-controller button {
+        width: 100%;
+        padding: 20px;
+        background-color: rgb(3, 175, 175);
+        color: white;
+        border: none;
+        border-radius: 5px;
+        font-size: 15px;
+        font-weight: bold;
+        cursor: pointer;
+        box-sizing: border-box;
+      }
+
+      .form-controller p {
+        text-align: right;
+        color: blue;
+        cursor: pointer;
+      }
+
+      .form-controller p:hover {
+        text-decoration: underline;
+      }
+
+      .seperator p {
+        width: 70%;
+        margin: 0 auto;
+        position: absolute;
+        top: 60%;
+        left: 5%;
+        text-align: center;
+        color: gray;
+        opacity: 0.8;
+      }
+      .icon{
+        width: 70%;
+        margin: 0 auto;
+        position: absolute;
+        text-align: center;
+        top: 65%;
+        left: 8%;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="left">
+      <img class="leftImg" src="./task2Images/health.png" alt="Background" />
+      <p> Discover the power of personalized health   <br>
+    insights and seamles tracking with MedTrack</p>
+    </div>
+
+    <div class="right">
+      <h1 class="login-title">Log in</h1>
+
+      <form class="form-controller">
+        <input type="email" placeholder="Email Address" /><br />
+        <input type="password" placeholder="Password" /><br />
+        <button type="submit">Login</button>
+        <p>Forget password?</p>
+      </form>
+
+      <div class="seperator">
+        <p>Or log in with</p>
+      </div>
+       <div class="icon">
+        <i class="fa-brands fa-facebook-f" 
+         style="color: gray; font-size: 38px; margin: 25px; border: 1px solid rgb(217, 215, 215); padding: 20px; border-radius: 10%; "></i>
+        <i class="fa-brands fa-google"  
+        style="color: gray; font-size: 38px; margin: 25px; border: 1px solid rgb(217, 215, 215); padding: 20px; border-radius: 10%; "></i>
+        <i class="fa-brands fa-twitter"
+         style="color: gray; font-size: 38px; margin: 25px; border: 1px solid rgb(217, 215, 215); padding: 20px; border-radius: 10%; "></i>
+        <i class="fa-brands fa-apple"
+        style="color: gray; font-size: 38px; margin: 25px; border: 1px solid rgb(217, 215, 215); padding: 20px; border-radius: 10%; "></i>
+       </div>
+      </div>
+    </div>
+  </body>
+</html>

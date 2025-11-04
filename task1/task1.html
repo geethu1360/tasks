@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Game Screen</title>
+    <style>
+      body {
+        margin: 0;
+        text-align: center;
+        background-color: white;
+      }
+
+      .background-section {
+        background-image: url("./task1Images/bg.jpg");
+        background-size: contain;
+        background-position: center;
+        background-repeat: no-repeat;
+        height: 90vh;
+        margin: 40px auto;
+        display: inline-block;
+        width: 100%;
+      }
+
+      .banner img {
+        height: 200px;
+        width: 280px;
+        display: block;
+        margin: 0 auto;
+        margin-top: 40px;
+      }
+
+      .menu {
+        margin-top: 20px;
+      }
+
+      .menu button {
+        background-color: #fdbb2d;
+        font-family: sans-serif;
+        font-weight: bold;
+        padding: 5px;
+        width: 90px;
+        margin: 10px auto;
+        border: 5px solid white;
+        border-radius: 25px;
+        font-size: 15px;
+        color: white;
+        cursor: pointer;
+        display: block;
+      }
+
+      .bottom-icons {
+        text-align: center;
+        margin-top: 40px;
+      }
+
+      .bottom-icons div {
+        display: inline-block;
+        margin: 0 10px;
+      }
+
+      .icon {
+        background-color: #ff4401;
+        font-size: 30px;
+        margin: 0 15px;
+        border-radius: 50%;
+        border: 5px solid white;
+        padding: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="background-section">
+      <div class="banner">
+        <img src="./task1Images/t2.png" />
+      </div>
+
+      <div class="menu">
+        <button>Play</button>
+        <button>Log In</button>
+        <button>Exit</button>
+      </div>
+
+      <div class="bottom-icons">
+        <div class="icon">🤍</div>
+        <div class="icon">🏆</div>
+        <div class="icon">📋</div>
+        <div class="icon">🛒</div>
+      </div>
+    </div>
+  </body>
+</html>
